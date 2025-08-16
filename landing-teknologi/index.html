@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="id">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>TechNova — Inovasi Digital</title>
+	<meta name="description" content="Landing page bertema teknologi, modern, responsif, dan cepat.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+	<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'><path fill='%2300D1FF' d='M128 16 224 64v128l-96 48L32 192V64z'/></svg>">
+	<meta name="theme-color" content="#0b0f19">
+</head>
+<body>
+	<header class="nav">
+		<div class="container">
+			<a class="brand" href="#">TechNova</a>
+			<nav class="menu" aria-label="Navigasi utama">
+				<a href="#fitur">Fitur</a>
+				<a href="#produk">Produk</a>
+				<a href="#harga">Harga</a>
+				<a href="#kontak" class="btn btn-outline">Hubungi</a>
+			</nav>
+			<button class="hamburger" id="hamburger" aria-label="Buka menu" aria-expanded="false">
+				<span></span><span></span><span></span>
+			</button>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<canvas id="hero-bg" aria-hidden="true"></canvas>
+			<div class="container hero-inner">
+				<h1>Bangun Masa Depan dengan Teknologi</h1>
+				<p>Kami mempercepat transformasi digital melalui solusi AI, cloud, dan data yang dapat diskalakan.</p>
+				<div class="cta">
+					<a href="#produk" class="btn btn-primary">Jelajahi Produk</a>
+					<a href="#demo" class="btn btn-secondary">Lihat Demo</a>
+				</div>
+				<div class="trusted">
+					<span>Dipercaya oleh</span>
+					<div class="logos">
+						<img src="https://dummyimage.com/100x28/101828/ffffff&text=ALFA" alt="Alfa logo" loading="lazy">
+						<img src="https://dummyimage.com/100x28/101828/ffffff&text=BETA" alt="Beta logo" loading="lazy">
+						<img src="https://dummyimage.com/100x28/101828/ffffff&text=GAMMA" alt="Gamma logo" loading="lazy">
+						<img src="https://dummyimage.com/100x28/101828/ffffff&text=OMEGA" alt="Omega logo" loading="lazy">
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="fitur" class="section">
+			<div class="container grid-3">
+				<div class="card">
+					<div class="icon gradient-blue">⚡</div>
+					<h3>Kinerja Cepat</h3>
+					<p>Arsitektur microservice dan CDN global memastikan latensi rendah di seluruh dunia.</p>
+				</div>
+				<div class="card">
+					<div class="icon gradient-purple">🧠</div>
+					<h3>AI Terintegrasi</h3>
+					<p>Model AI siap pakai untuk rekomendasi, prediksi, dan automasi alur kerja.</p>
+				</div>
+				<div class="card">
+					<div class="icon gradient-cyan">🔒</div>
+					<h3>Keamanan Kelas Enterprise</h3>
+					<p>Enkripsi end-to-end, SSO, dan audit log memastikan kepatuhan dan ketenangan.</p>
+				</div>
+			</div>
+		</section>
+
+		<section id="produk" class="section alt">
+			<div class="container product">
+				<div class="product-copy">
+					<h2>Platform Data Real-time</h2>
+					<p>Streaming data, pemrosesan event, dan dasbor observabilitas dalam satu platform terpadu.</p>
+					<ul class="checks">
+						<li>Integrasi Kafka, Pulsar, dan Webhooks</li>
+						<li>Skalabilitas otomatis dan hemat biaya</li>
+						<li>SDK untuk JavaScript, Python, Go</li>
+					</ul>
+					<a href="#harga" class="btn btn-primary">Lihat Harga</a>
+				</div>
+				<div class="product-media">
+					<img src="https://dummyimage.com/640x400/0b1220/00d1ff&text=Realtime+Dashboard" alt="Dashboard realtime" loading="lazy">
+				</div>
+			</div>
+		</section>
+
+		<section id="harga" class="section">
+			<div class="container pricing">
+				<div class="price-card">
+					<h3>Starter</h3>
+					<p class="price">Rp 99K<span>/bln</span></p>
+					<ul>
+						<li>10K event/bulan</li>
+						<li>1 proyek</li>
+						<li>Email support</li>
+					</ul>
+					<button class="btn btn-secondary">Mulai</button>
+				</div>
+				<div class="price-card highlight">
+					<h3>Pro</h3>
+					<p class="price">Rp 499K<span>/bln</span></p>
+					<ul>
+						<li>1M event/bulan</li>
+						<li>Tak terbatas proyek</li>
+						<li>Prioritas support</li>
+					</ul>
+					<button class="btn btn-primary">Pilih Pro</button>
+				</div>
+				<div class="price-card">
+					<h3>Enterprise</h3>
+					<p class="price">Hubungi</p>
+					<ul>
+						<li>Dedicated cluster</li>
+						<li>SLA 99.99%</li>
+						<li>Solusi kustom</li>
+					</ul>
+					<button class="btn btn-outline">Kontak Sales</button>
+				</div>
+			</div>
+		</section>
+
+		<section id="demo" class="section alt">
+			<div class="container demo">
+				<div class="code">
+					<pre><code id="snippet">npm install technova-sdk
+
+import { Client } from 'technova'
+
+const client = new Client({ apiKey: process.env.TECHNOVA_KEY })
+await client.events.publish({ type: 'signup', userId: '123' })</code></pre>
+					<button id="copy" class="btn btn-secondary small" aria-label="Salin kode">Salin</button>
+				</div>
+				<div class="preview">
+					<div class="window">
+						<div class="dots"><span></span><span></span><span></span></div>
+						<div class="content" id="preview-content">Menjalankan simulasi event...</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section id="kontak" class="section">
+			<div class="container contact">
+				<h2>Hubungi Kami</h2>
+				<p class="muted">Butuh demo khusus atau konsultasi? Kirim pesan Anda, tim kami akan membalas dalam 1x24 jam.</p>
+				<form class="contact-form" onsubmit="event.preventDefault(); alert('Terima kasih! Kami akan segera menghubungi Anda.');">
+					<input type="email" placeholder="Email Anda" required>
+					<textarea placeholder="Pesan Anda" rows="4" required></textarea>
+					<button type="submit" class="btn btn-primary">Kirim</button>
+				</form>
+			</div>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<div class="container">
+			<p>© <span id="year"></span> TechNova. Seluruh hak cipta dilindungi.</p>
+			<nav>
+				<a href="#">Kebijakan Privasi</a>
+				<a href="#">Ketentuan Layanan</a>
+			</nav>
+		</div>
+	</footer>
+
+	<script src="script.js" defer></script>
+</body>
+</html>
